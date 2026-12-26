@@ -1,5 +1,6 @@
 "use client";
 import { cn } from "cn";
+import Link from "next/link";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFish } from "@fortawesome/free-solid-svg-icons";
 
@@ -15,10 +16,14 @@ const Header: React.FC = () => {
             )}
         >
             <div>
-            <FontAwesomeIcon icon={faFish} className="mr-1" />
-            Header
+                <Link href="/">
+                    <FontAwesomeIcon icon={faFish} className="mr-1" />
+                    Header
+                </Link>
             </div>
-            <div>About</div>
+            <div>
+                <Link href="/about">About</Link>
+            </div>
         </div>
         </div>
     </header>
